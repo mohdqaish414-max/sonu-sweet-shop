@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonu Sweet House & Sehra Decoration</title>
+    <link rel="stylesheet" href="design.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>Sonu Sweets</h1>
+                <p><i class="fas fa-map-marker-alt"></i> Husainabad Grint, Utraula</p>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search sweets or decor...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-right">
+                <a href="https://instagram.com/sonu_sweet_shop" target="_blank" class="insta-link">
+                    <i class="fab fa-instagram"></i>
+
+                    <span class="insta-text">Open insta id to view more stages or mandap etc.</span>
+                </a>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>+
+    
+
+    <div class="tab-switcher">
+        <button class="tab-btn active" onclick="openSection(event, 'sweets')">Sweet Shop</button>
+        <button class="tab-btn" onclick="openSection(event, 'decor')">Sehra & Stage House</button>
+    </div>
+
+    <main class="main-content">
+        <section id="sweets" class="content-section active">
+            <div class="banner">
+                <h2>Fresh & Pure Mithai</h2>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="imagesweet/gulabj1.jpeg" alt="Gulab Jamun">
+                    <div class="p-info">
+                        <h3>Special Gulab Jamun</h3>
+                        <p class="price">₹ 8/pc</p>
+                        <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="decor" class="content-section">
+            <div class="banner">
+                <h2>Wedding & Stage Decor</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="imagesweet/decor1.jpeg" alt="Stage Decor">
+                    <div class="p-info">
+                        <h3>Royal Stage Setup</h3>
+                        <button class="add-btn">Enquire Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="info-section">
+            <div class="booking-card">
+                <h3>WhatsApp Booking</h3>
+                <input type="text" id="clientName" placeholder="Aapka Naam">
+                <select id="waService">
+                    <option value="Sweets Order">Sweets Order (Sonu Bhai)</option>
+                    <option value="Stage/Sehra Decor">Stage Decor (Tahir Bhai)</option>
+                </select>
+                <textarea id="waMsg" placeholder="Order details likhein..."></textarea>
+                <button class="wa-submit" onclick="sendWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                </button>
+            </div>
+            <div class="about-card">
+                <h3>Contact Details</h3>
+                <p><strong>Sonu:</strong> 6393079226</p>
+                <p><strong>Tahir:</strong> 7235017672</p>
+                <p><strong>Mo Tarif:</strong> 9648420524</p>
+                <hr>
+                <p><strong>Address:</strong> Husainabad Grint, Balrampur</p>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <h3 style="text-align:center; padding:10px;">Visit our shop on Google map</h3>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3546.1030386762314!2d82.4932649!3d27.3273322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39975b72c713a367%3A0x8c10ec0f1751123e!2z4KS44KWL4KSo4KWCIOCkuOCljeCkteClgOCknCDgpLngpL7gpIngpLggJiDgpJXgpY_gpKvgpYAg4KS24KWN4KSq!5e0!3m2!1sen!2sin!4v1713635000000!5m2!1sen!2sin"
+                width="100%" height="400" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2026 Sonu Sweet House & Sehra House | Developed by Mo Qaish</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
